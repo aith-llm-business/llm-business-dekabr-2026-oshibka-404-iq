@@ -1,0 +1,31 @@
+{
+  "query": {
+    "ingredient": "молоко",
+    "amount": 1000,
+    "unit": "мл",
+    "home": 100,
+    "budget_rub": 139,
+    "exclude": [
+      "лактоза"
+    ]
+  },
+  "status": "ok",
+  "items": [
+    {
+      "id": "M2",
+      "ingredient": "молоко",
+      "name": "Молоко безлактозное",
+      "size": 1000,
+      "unit": "мл",
+      "price_rub": 139,
+      "stock": 3,
+      "composition": "молоко и лактаза",
+      "tags": [
+        "молоко"
+      ],
+      "packs": 1,
+      "cost_rub": 139
+    }
+  ],
+  "need": 900
+}
