@@ -1,0 +1,109 @@
+model,case_id,group,status,solved,reason,provider,returned_model,started_at,finish_reason,duration_s,api_calls,prompt_tokens,completion_tokens,total_tokens,cached_tokens,cache_write_tokens,reasoning_tokens,cost_usd_reported,cost_usd,cost_source
+amazon/nova-micro-v1,01,обычный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:33.320792+00:00,stop,1.7084,1,577,43,620,0,0,0,0.000026215,0.000026215,api_reported
+amazon/nova-micro-v1,02,обычный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:35.029792+00:00,stop,0.8326,1,521,43,564,0,0,0,0.000024255,0.000024255,api_reported
+amazon/nova-micro-v1,03,обычный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:35.862828+00:00,stop,1.2154,1,419,44,463,0,0,0,0.000020825,0.000020825,api_reported
+amazon/nova-micro-v1,04,обычный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:37.078576+00:00,stop,1.1789,1,498,44,542,0,0,0,0.00002359,0.00002359,api_reported
+amazon/nova-micro-v1,05,обычный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:38.257751+00:00,stop,0.8697,1,414,44,458,0,0,0,0.00002065,0.00002065,api_reported
+amazon/nova-micro-v1,06,обычный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:39.127893+00:00,stop,0.8795,1,496,44,540,0,0,0,0.00002352,0.00002352,api_reported
+amazon/nova-micro-v1,07,обычный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:40.007721+00:00,stop,0.9407,1,504,44,548,0,0,0,0.0000238,0.0000238,api_reported
+amazon/nova-micro-v1,08,обычный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:40.948724+00:00,stop,0.8377,1,420,44,464,0,0,0,0.00002086,0.00002086,api_reported
+amazon/nova-micro-v1,09,сложный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:41.786771+00:00,stop,0.9205,1,524,44,568,0,0,0,0.0000245,0.0000245,api_reported
+amazon/nova-micro-v1,10,сложный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:42.707617+00:00,stop,1.4337,1,449,44,493,0,0,0,0.000021875,0.000021875,api_reported
+amazon/nova-micro-v1,11,сложный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:44.141656+00:00,stop,1.0157,1,339,40,379,0,0,0,0.000017465,0.000017465,api_reported
+amazon/nova-micro-v1,12,сложный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:45.157664+00:00,stop,0.9332,1,435,44,479,0,0,0,0.000021385,0.000021385,api_reported
+amazon/nova-micro-v1,13,сложный,incorrect,0,choices_mismatch,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:46.091122+00:00,stop,1.124,1,339,68,407,0,0,0,0.000021385,0.000021385,api_reported
+amazon/nova-micro-v1,14,сложный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:47.215424+00:00,stop,1.0207,1,435,43,478,0,0,0,0.000021245,0.000021245,api_reported
+amazon/nova-micro-v1,15,сложный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:48.236489+00:00,stop,1.3319,1,436,44,480,0,0,0,0.00002142,0.00002142,api_reported
+amazon/nova-micro-v1,16,сложный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:49.568708+00:00,stop,1.3328,1,344,40,384,0,0,0,0.00001764,0.00001764,api_reported
+amazon/nova-micro-v1,17,сложный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:50.901869+00:00,stop,1.4318,1,427,44,471,0,0,0,0.000021105,0.000021105,api_reported
+amazon/nova-micro-v1,18,сложный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:52.333991+00:00,stop,0.9212,1,425,44,469,0,0,0,0.000021035,0.000021035,api_reported
+amazon/nova-micro-v1,19,сложный,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:53.255561+00:00,stop,0.722,1,416,44,460,0,0,0,0.00002072,0.00002072,api_reported
+amazon/nova-micro-v1,20,граница,incorrect,0,status_mismatch,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:53.977890+00:00,stop,0.9165,1,325,47,372,0,0,0,0.000017955,0.000017955,api_reported
+amazon/nova-micro-v1,21,граница,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:54.894708+00:00,stop,0.8389,1,328,38,366,0,0,0,0.0000168,0.0000168,api_reported
+amazon/nova-micro-v1,22,граница,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:55.734742+00:00,stop,0.8996,1,329,40,369,0,0,0,0.000017115,0.000017115,api_reported
+amazon/nova-micro-v1,23,граница,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:56.634626+00:00,stop,0.8186,1,322,40,362,0,0,0,0.00001687,0.00001687,api_reported
+amazon/nova-micro-v1,24,граница,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:57.453602+00:00,stop,1.4331,1,343,58,401,0,0,0,0.000020125,0.000020125,api_reported
+amazon/nova-micro-v1,25,граница,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:58.886993+00:00,stop,0.8206,1,334,50,384,0,0,0,0.00001869,0.00001869,api_reported
+amazon/nova-micro-v1,26,граница,incorrect,0,choices_mismatch,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:30:59.707948+00:00,stop,2.2153,1,322,88,410,0,0,0,0.00002359,0.00002359,api_reported
+amazon/nova-micro-v1,27,граница,incorrect,0,choices_mismatch,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:31:01.923552+00:00,stop,0.9571,1,317,70,387,0,0,0,0.000020895,0.000020895,api_reported
+amazon/nova-micro-v1,28,граница,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:31:02.880913+00:00,stop,0.9217,1,336,40,376,0,0,0,0.00001736,0.00001736,api_reported
+amazon/nova-micro-v1,29,граница,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:31:03.802875+00:00,stop,0.926,1,329,40,369,0,0,0,0.000017115,0.000017115,api_reported
+amazon/nova-micro-v1,30,граница,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:31:04.729145+00:00,stop,0.7115,1,316,38,354,0,0,0,0.00001638,0.00001638,api_reported
+amazon/nova-micro-v1,31,граница,incorrect,0,choices_mismatch,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:31:05.440953+00:00,stop,1.0237,1,339,82,421,0,0,0,0.000023345,0.000023345,api_reported
+amazon/nova-micro-v1,32,граница,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:31:06.464952+00:00,stop,1.2297,1,319,38,357,0,0,0,0.000016485,0.000016485,api_reported
+amazon/nova-micro-v1,33,язык,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:31:07.694993+00:00,stop,1.2275,1,577,43,620,0,0,0,0.000026215,0.000026215,api_reported
+amazon/nova-micro-v1,34,язык,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:31:08.922831+00:00,stop,0.9225,1,499,44,543,0,0,0,0.000023625,0.000023625,api_reported
+amazon/nova-micro-v1,35,язык,incorrect,0,context_mismatch,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:31:09.845745+00:00,stop,0.9703,1,323,40,363,0,0,0,0.000016905,0.000016905,api_reported
+amazon/nova-micro-v1,36,язык,solved,1,,Amazon Bedrock,amazon/nova-micro-v1,2026-12-23T14:31:10.816263+00:00,stop,0.9281,1,442,44,486,0,0,0,0.00002163,0.00002163,api_reported
+claude-haiku-5-5,01,обычный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:11.744735+00:00,stop,1.7624,1,615,173,788,,,,,0.000148,public_tariff_estimate
+claude-haiku-5-5,02,обычный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:13.507540+00:00,stop,1.2818,1,554,139,693,,,,,0.0001249,public_tariff_estimate
+claude-haiku-5-5,03,обычный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:14.789612+00:00,stop,1.2003,1,437,114,551,,,,,0.0001007,public_tariff_estimate
+claude-haiku-5-5,04,обычный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:15.990193+00:00,stop,1.3404,1,525,117,642,,,,,0.000111,public_tariff_estimate
+claude-haiku-5-5,05,обычный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:17.330927+00:00,stop,1.5244,1,441,172,613,,,,,0.0001301,public_tariff_estimate
+claude-haiku-5-5,06,обычный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:18.855663+00:00,stop,1.0826,1,526,111,637,,,,,0.0001081,public_tariff_estimate
+claude-haiku-5-5,07,обычный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:19.938567+00:00,stop,1.1701,1,527,129,656,,,,,0.0001172,public_tariff_estimate
+claude-haiku-5-5,08,обычный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:21.109129+00:00,stop,1.354,1,439,130,569,,,,,0.0001089,public_tariff_estimate
+claude-haiku-5-5,09,сложный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:22.463336+00:00,stop,1.3166,1,556,135,691,,,,,0.0001231,public_tariff_estimate
+claude-haiku-5-5,10,сложный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:23.780304+00:00,stop,2.3452,1,472,367,839,,,,,0.0002307,public_tariff_estimate
+claude-haiku-5-5,11,сложный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:26.125731+00:00,stop,1.2372,1,355,123,478,,,,,0.000097,public_tariff_estimate
+claude-haiku-5-5,12,сложный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:27.363185+00:00,stop,1.5313,1,459,203,662,,,,,0.0001474,public_tariff_estimate
+claude-haiku-5-5,13,сложный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:28.894792+00:00,stop,2.0454,1,354,289,643,,,,,0.0001799,public_tariff_estimate
+claude-haiku-5-5,14,сложный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:30.940553+00:00,stop,2.5599,1,460,169,629,,,,,0.0001305,public_tariff_estimate
+claude-haiku-5-5,15,сложный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:33.500831+00:00,stop,1.4323,1,465,168,633,,,,,0.0001305,public_tariff_estimate
+claude-haiku-5-5,16,сложный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:34.933489+00:00,stop,1.7404,1,360,245,605,,,,,0.0001585,public_tariff_estimate
+claude-haiku-5-5,17,сложный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:36.674273+00:00,stop,1.3302,1,444,125,569,,,,,0.0001069,public_tariff_estimate
+claude-haiku-5-5,18,сложный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:38.004797+00:00,stop,1.5227,1,444,185,629,,,,,0.0001369,public_tariff_estimate
+claude-haiku-5-5,19,сложный,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:39.527895+00:00,stop,1.556,1,436,122,558,,,,,0.0001046,public_tariff_estimate
+claude-haiku-5-5,20,граница,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:41.084227+00:00,stop,1.6307,1,341,203,544,,,,,0.0001356,public_tariff_estimate
+claude-haiku-5-5,21,граница,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:42.715186+00:00,stop,1.4338,1,340,178,518,,,,,0.000123,public_tariff_estimate
+claude-haiku-5-5,22,граница,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:44.149272+00:00,stop,2.3539,1,341,319,660,,,,,0.0001936,public_tariff_estimate
+claude-haiku-5-5,23,граница,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:46.503370+00:00,stop,1.0255,1,335,39,374,,,,,0.000053,public_tariff_estimate
+claude-haiku-5-5,24,граница,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:47.529222+00:00,stop,0.8878,1,359,55,414,,,,,0.0000634,public_tariff_estimate
+claude-haiku-5-5,25,граница,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:48.417384+00:00,stop,0.9539,1,352,48,400,,,,,0.0000592,public_tariff_estimate
+claude-haiku-5-5,26,граница,incorrect,0,choices_mismatch,,claude-haiku-5-5,2026-12-23T14:31:49.371581+00:00,stop,2.5598,1,338,394,732,,,,,0.0002308,public_tariff_estimate
+claude-haiku-5-5,27,граница,incorrect,0,choices_mismatch,,claude-haiku-5-5,2026-12-23T14:31:51.931650+00:00,stop,2.2114,1,334,372,706,,,,,0.0002194,public_tariff_estimate
+claude-haiku-5-5,28,граница,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:54.143342+00:00,stop,1.0378,1,350,99,449,,,,,0.0000845,public_tariff_estimate
+claude-haiku-5-5,29,граница,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:55.181427+00:00,stop,2.8937,1,350,475,825,,,,,0.0002725,public_tariff_estimate
+claude-haiku-5-5,30,граница,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:58.075347+00:00,stop,1.0239,1,332,39,371,,,,,0.0000527,public_tariff_estimate
+claude-haiku-5-5,31,граница,solved,1,,,claude-haiku-5-5,2026-12-23T14:31:59.099497+00:00,stop,1.4232,1,350,178,528,,,,,0.000124,public_tariff_estimate
+claude-haiku-5-5,32,граница,solved,1,,,claude-haiku-5-5,2026-12-23T14:32:00.523064+00:00,stop,1.648,1,334,201,535,,,,,0.0001339,public_tariff_estimate
+claude-haiku-5-5,33,язык,solved,1,,,claude-haiku-5-5,2026-12-23T14:32:02.171384+00:00,stop,1.6481,1,615,183,798,,,,,0.000153,public_tariff_estimate
+claude-haiku-5-5,34,язык,solved,1,,,claude-haiku-5-5,2026-12-23T14:32:03.819793+00:00,stop,1.2254,1,526,132,658,,,,,0.0001186,public_tariff_estimate
+claude-haiku-5-5,35,язык,incorrect,0,context_mismatch,,claude-haiku-5-5,2026-12-23T14:32:05.045598+00:00,stop,1.3272,1,335,173,508,,,,,0.00012,public_tariff_estimate
+claude-haiku-5-5,36,язык,solved,1,,,claude-haiku-5-5,2026-12-23T14:32:06.373172+00:00,stop,1.8413,1,471,263,734,,,,,0.0001786,public_tariff_estimate
+openai/gpt-oss-20b,01,обычный,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:32:08.214820+00:00,stop,1.0229,1,505,132,637,0,0,99,0.00013337,0.00013337,api_reported
+openai/gpt-oss-20b,02,обычный,solved,1,,Amazon Bedrock,openai/gpt-oss-20b,2026-12-23T14:32:09.238041+00:00,stop,1.7397,1,464,250,714,0,0,196,0.00012462,0.00012462,api_reported
+openai/gpt-oss-20b,03,обычный,invalid_response,0,output_limit,DeepInfra,openai/gpt-oss-20b,2026-12-23T14:32:10.978103+00:00,length,10.4958,1,356,1000,1356,32,0,970,0.0001502,0.0001502,api_reported
+openai/gpt-oss-20b,04,обычный,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:32:21.474407+00:00,stop,1.0744,1,439,268,707,0,0,235,0.00017111,0.00017111,api_reported
+openai/gpt-oss-20b,05,обычный,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:32:22.549152+00:00,stop,1.3746,1,368,582,950,0,0,549,0.00027208,0.00027208,api_reported
+openai/gpt-oss-20b,06,обычный,solved,1,,Amazon Bedrock,openai/gpt-oss-20b,2026-12-23T14:32:23.924098+00:00,stop,3.3881,1,431,483,914,0,0,396,0.00020353,0.00020353,api_reported
+openai/gpt-oss-20b,07,обычный,solved,1,,DeepInfra,openai/gpt-oss-20b,2026-12-23T14:32:27.312563+00:00,stop,3.8809,1,429,350,779,224,0,264,0.00005851,0.00005851,api_reported
+openai/gpt-oss-20b,08,обычный,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:32:31.193892+00:00,stop,0.8785,1,367,367,734,0,0,334,0.00019451,0.00019451,api_reported
+openai/gpt-oss-20b,09,сложный,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:32:32.072645+00:00,stop,1.0233,1,469,275,744,0,0,242,0.00017873,0.00017873,api_reported
+openai/gpt-oss-20b,10,сложный,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:32:33.096289+00:00,stop,0.8288,1,396,317,713,0,0,284,0.00018144,0.00018144,api_reported
+openai/gpt-oss-20b,11,сложный,incorrect,0,choices_mismatch,DeepInfra,openai/gpt-oss-20b,2026-12-23T14:32:33.925436+00:00,stop,7.6185,1,286,643,929,224,0,675,0.00009524,0.00009524,api_reported
+openai/gpt-oss-20b,12,сложный,solved,1,,DeepInfra,openai/gpt-oss-20b,2026-12-23T14:32:41.544367+00:00,stop,5.0867,1,372,331,703,224,0,282,0.00005414,0.00005414,api_reported
+openai/gpt-oss-20b,13,сложный,incorrect,0,choices_mismatch,Amazon Bedrock,openai/gpt-oss-20b,2026-12-23T14:32:46.631485+00:00,stop,3.8878,1,296,480,776,0,0,497,0.00019168,0.00019168,api_reported
+openai/gpt-oss-20b,14,сложный,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:32:50.519658+00:00,stop,0.9108,1,386,166,552,0,0,133,0.00012538,0.00012538,api_reported
+openai/gpt-oss-20b,15,сложный,solved,1,,PrimeIntellect,openai/gpt-oss-20b,2026-12-23T14:32:51.430758+00:00,stop,1.7361,1,389,354,743,64,0,320,0.00018272,0.00018272,api_reported
+openai/gpt-oss-20b,16,сложный,incorrect,0,choices_mismatch,PrimeIntellect,openai/gpt-oss-20b,2026-12-23T14:32:53.167180+00:00,stop,2.9307,1,304,730,1034,240,0,638,0.000275,0.000275,api_reported
+openai/gpt-oss-20b,17,сложный,solved,1,,PrimeIntellect,openai/gpt-oss-20b,2026-12-23T14:32:56.098239+00:00,stop,2.6247,1,374,607,981,240,0,573,0.0002521,0.0002521,api_reported
+openai/gpt-oss-20b,18,сложный,solved,1,,PrimeIntellect,openai/gpt-oss-20b,2026-12-23T14:32:58.723300+00:00,stop,2.8499,1,369,618,987,64,0,584,0.00025792,0.00025792,api_reported
+openai/gpt-oss-20b,19,сложный,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:33:01.573602+00:00,stop,1.2585,1,367,539,906,0,0,506,0.00025643,0.00025643,api_reported
+openai/gpt-oss-20b,20,граница,solved,1,,DeepInfra,openai/gpt-oss-20b,2026-12-23T14:33:02.832432+00:00,stop,8.2979,1,275,816,1091,224,0,1010,0.00011913,0.00011913,api_reported
+openai/gpt-oss-20b,21,граница,solved,1,,PrimeIntellect,openai/gpt-oss-20b,2026-12-23T14:33:11.130711+00:00,stop,2.6116,1,288,602,890,64,0,569,0.00023692,0.00023692,api_reported
+openai/gpt-oss-20b,22,граница,incorrect,0,choices_mismatch,PrimeIntellect,openai/gpt-oss-20b,2026-12-23T14:33:13.742595+00:00,stop,2.9308,1,289,727,1016,240,0,639,0.0002711,0.0002711,api_reported
+openai/gpt-oss-20b,23,граница,incorrect,0,choices_mismatch,Groq,openai/gpt-oss-20b,2026-12-23T14:33:16.673581+00:00,stop,1.6214,1,284,887,1171,0,0,804,0.0003676,0.0003676,api_reported
+openai/gpt-oss-20b,24,граница,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:33:18.295326+00:00,stop,1.4409,1,301,611,912,0,0,565,0.00027113,0.00027113,api_reported
+openai/gpt-oss-20b,25,граница,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:33:19.736621+00:00,stop,1.1145,1,298,529,827,0,0,486,0.0002411,0.0002411,api_reported
+openai/gpt-oss-20b,26,граница,incorrect,0,choices_mismatch,Amazon Bedrock,openai/gpt-oss-20b,2026-12-23T14:33:20.851412+00:00,stop,2.7818,1,280,470,750,0,0,522,0.0001869,0.0001869,api_reported
+openai/gpt-oss-20b,27,граница,incorrect,0,choices_mismatch,Groq,openai/gpt-oss-20b,2026-12-23T14:33:23.633576+00:00,stop,1.1753,1,281,394,675,0,0,347,0.00018961,0.00018961,api_reported
+openai/gpt-oss-20b,28,граница,solved,1,,PrimeIntellect,openai/gpt-oss-20b,2026-12-23T14:33:24.809184+00:00,stop,2.3548,1,295,368,663,256,0,334,0.00016428,0.00016428,api_reported
+openai/gpt-oss-20b,29,граница,incorrect,0,choices_mismatch,Amazon Bedrock,openai/gpt-oss-20b,2026-12-23T14:33:27.164377+00:00,stop,4.7581,1,289,668,957,0,0,807,0.00025692,0.00025692,api_reported
+openai/gpt-oss-20b,30,граница,incorrect,0,choices_mismatch,Groq,openai/gpt-oss-20b,2026-12-23T14:33:31.922841+00:00,stop,1.438,1,279,748,1027,0,0,714,0.00031671,0.00031671,api_reported
+openai/gpt-oss-20b,31,граница,solved,1,,PrimeIntellect,openai/gpt-oss-20b,2026-12-23T14:33:33.361180+00:00,stop,2.1382,1,297,459,756,240,0,425,0.0001923,0.0001923,api_reported
+openai/gpt-oss-20b,32,граница,incorrect,0,choices_mismatch,Groq,openai/gpt-oss-20b,2026-12-23T14:33:35.499717+00:00,stop,1.0811,1,281,329,610,0,0,265,0.00016621,0.00016621,api_reported
+openai/gpt-oss-20b,33,язык,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:33:36.581096+00:00,stop,0.8232,1,506,266,772,0,0,233,0.00018178,0.00018178,api_reported
+openai/gpt-oss-20b,34,язык,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:33:37.404643+00:00,stop,0.923,1,441,288,729,0,0,255,0.00017865,0.00017865,api_reported
+openai/gpt-oss-20b,35,язык,incorrect,0,context_mismatch,Groq,openai/gpt-oss-20b,2026-12-23T14:33:38.327956+00:00,stop,1.2745,1,285,570,855,0,0,526,0.00025365,0.00025365,api_reported
+openai/gpt-oss-20b,36,язык,solved,1,,Groq,openai/gpt-oss-20b,2026-12-23T14:33:39.602796+00:00,stop,1.0837,1,390,249,639,0,0,216,0.00015594,0.00015594,api_reported

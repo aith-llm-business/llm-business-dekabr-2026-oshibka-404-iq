@@ -1,0 +1,70 @@
+{
+  "pilot_solved_tasks": 16000,
+  "apis": {
+    "amazon/nova-micro-v1": {
+      "n": 36,
+      "solved": 30,
+      "success_rate": 0.8333333333333334,
+      "cost_set_rub": 0.061624055416,
+      "fixed_rub": 0,
+      "variable_rub_per_solved": 0.0020541351805333334,
+      "attempts_expected": 19200.0,
+      "monthly_rub": 32.86616288853333,
+      "full_rub_per_solved": 0.0020541351805333334
+    },
+    "claude-haiku-5-5": {
+      "n": 36,
+      "solved": 33,
+      "success_rate": 0.9166666666666666,
+      "cost_set_rub": 0.39814507768,
+      "fixed_rub": 0,
+      "variable_rub_per_solved": 0.012065002353939395,
+      "attempts_expected": 17454.545454545456,
+      "monthly_rub": 193.04003766303032,
+      "full_rub_per_solved": 0.012065002353939395
+    },
+    "openai/gpt-oss-20b": {
+      "n": 36,
+      "solved": 24,
+      "success_rate": 0.6666666666666666,
+      "cost_set_rub": 0.588328107136,
+      "fixed_rub": 0,
+      "variable_rub_per_solved": 0.02451367113066667,
+      "attempts_expected": 24000.0,
+      "monthly_rub": 392.2187380906667,
+      "full_rub_per_solved": 0.02451367113066667
+    }
+  },
+  "server": {
+    "mean_input_tokens": 353.5,
+    "mean_output_tokens": 485.3611111111111,
+    "assumed_success_rate": 0.6666666666666666,
+    "seconds_per_attempt": 5.8196512345679015,
+    "hours": 720,
+    "effective_hours": 251.99999999999997,
+    "capacity_solved": 103923,
+    "expected_attempts": 24000.0,
+    "amortization_rub": 5442.888888888889,
+    "maintenance_rub": 2000,
+    "idle_kwh": 43.199999999999996,
+    "idle_electricity_rub": 521.856,
+    "fixed_rub": 9964.744888888888,
+    "incremental_kwh_per_attempt": 0.0003071482596021948,
+    "variable_rub_per_solved": 0.005565526463991771,
+    "monthly_rub": 10053.793312312757,
+    "full_rub_per_solved": 0.6283620820195474,
+    "cost_at_capacity_rub": 10543.131095606306,
+    "comparisons": {
+      "openai/gpt-oss-20b": {
+        "theoretical_cross_solved": 525895.5461963731,
+        "within_capacity": false,
+        "api_at_capacity_rub": 2547.5342449122722
+      },
+      "amazon/nova-micro-v1": {
+        "theoretical_cross_solved": null,
+        "within_capacity": false,
+        "api_at_capacity_rub": 213.47189036656562
+      }
+    }
+  }
+}
