@@ -1,0 +1,237 @@
+{
+  "amazon/nova-micro-v1": {
+    "n": 36,
+    "solved": 30,
+    "success_rate": "0.8333333333333333333333333333",
+    "statuses": {
+      "solved": 30,
+      "incorrect": 6
+    },
+    "quantiles": {
+      "duration_s": {
+        "n": 36,
+        "missing": 0,
+        "total": "38.4111",
+        "p50": "0.93695",
+        "p90": "1.43245",
+        "p95": "1.502375",
+        "mean": "1.066975"
+      },
+      "prompt_tokens": {
+        "n": 36,
+        "missing": 0,
+        "total": "14518",
+        "p50": "415.0",
+        "p90": "512.5",
+        "p95": "537.25",
+        "mean": "403.2777777777777777777777778"
+      },
+      "completion_tokens": {
+        "n": 36,
+        "missing": 0,
+        "total": "1689",
+        "p50": "44.0",
+        "p90": "63.0",
+        "p95": "73.00",
+        "mean": "46.91666666666666666666666667"
+      },
+      "total_tokens": {
+        "n": 36,
+        "missing": 0,
+        "total": "16207",
+        "p50": "459.0",
+        "p90": "556.0",
+        "p95": "581.00",
+        "mean": "450.1944444444444444444444444"
+      }
+    },
+    "groups": {
+      "обычный": {
+        "n": 8,
+        "solved": 8
+      },
+      "сложный": {
+        "n": 11,
+        "solved": 10
+      },
+      "граница": {
+        "n": 13,
+        "solved": 9
+      },
+      "язык": {
+        "n": 4,
+        "solved": 3
+      }
+    },
+    "providers": {
+      "Amazon Bedrock": 36
+    },
+    "costs": {
+      "api_reported": 36
+    },
+    "cost_set_usd": "0.000744590",
+    "cost_per_solved_usd": "0.00002481966666666666666666666667",
+    "cached_tokens": 0,
+    "cached_token_data_present": 36,
+    "reasoning_tokens": 0,
+    "reasoning_token_data_present": 36
+  },
+  "claude-haiku-5-5": {
+    "n": 36,
+    "solved": 33,
+    "success_rate": "0.9166666666666666666666666667",
+    "statuses": {
+      "solved": 33,
+      "incorrect": 3
+    },
+    "quantiles": {
+      "duration_s": {
+        "n": 36,
+        "missing": 0,
+        "total": "56.4586",
+        "p50": "1.43305",
+        "p90": "2.34955",
+        "p95": "2.559825",
+        "mean": "1.568294444444444444444444444"
+      },
+      "prompt_tokens": {
+        "n": 36,
+        "missing": 0,
+        "total": "15272",
+        "p50": "436.5",
+        "p90": "540.5",
+        "p95": "570.75",
+        "mean": "424.2222222222222222222222222"
+      },
+      "completion_tokens": {
+        "n": 36,
+        "missing": 0,
+        "total": "6567",
+        "p50": "170.5",
+        "p90": "343.0",
+        "p95": "377.50",
+        "mean": "182.4166666666666666666666667"
+      },
+      "total_tokens": {
+        "n": 36,
+        "missing": 0,
+        "total": "21839",
+        "p50": "629.0",
+        "p90": "761.0",
+        "p95": "804.75",
+        "mean": "606.6388888888888888888888889"
+      }
+    },
+    "groups": {
+      "обычный": {
+        "n": 8,
+        "solved": 8
+      },
+      "сложный": {
+        "n": 11,
+        "solved": 11
+      },
+      "граница": {
+        "n": 13,
+        "solved": 11
+      },
+      "язык": {
+        "n": 4,
+        "solved": 3
+      }
+    },
+    "providers": {
+      "не указан": 36
+    },
+    "costs": {
+      "public_tariff_estimate": 36
+    },
+    "cost_set_usd": "0.0048107",
+    "cost_per_solved_usd": "0.0001457787878787878787878787879",
+    "cached_tokens": 0,
+    "cached_token_data_present": 0,
+    "reasoning_tokens": 0,
+    "reasoning_token_data_present": 0
+  },
+  "openai/gpt-oss-20b": {
+    "n": 36,
+    "solved": 24,
+    "success_rate": "0.6666666666666666666666666667",
+    "statuses": {
+      "solved": 24,
+      "invalid_response": 1,
+      "incorrect": 11
+    },
+    "quantiles": {
+      "duration_s": {
+        "n": 36,
+        "missing": 0,
+        "total": "92.4595",
+        "p50": "1.67875",
+        "p90": "4.92240",
+        "p95": "7.788350",
+        "mean": "2.568319444444444444444444444"
+      },
+      "prompt_tokens": {
+        "n": 36,
+        "missing": 0,
+        "total": "12726",
+        "p50": "361.5",
+        "p90": "452.5",
+        "p95": "478.00",
+        "mean": "353.5"
+      },
+      "completion_tokens": {
+        "n": 36,
+        "missing": 0,
+        "total": "17473",
+        "p50": "475.0",
+        "p90": "739.0",
+        "p95": "833.75",
+        "mean": "485.3611111111111111111111111"
+      },
+      "total_tokens": {
+        "n": 36,
+        "missing": 0,
+        "total": "30199",
+        "p50": "777.5",
+        "p90": "1030.5",
+        "p95": "1111.00",
+        "mean": "838.8611111111111111111111111"
+      }
+    },
+    "groups": {
+      "обычный": {
+        "n": 8,
+        "solved": 7
+      },
+      "сложный": {
+        "n": 11,
+        "solved": 8
+      },
+      "граница": {
+        "n": 13,
+        "solved": 6
+      },
+      "язык": {
+        "n": 4,
+        "solved": 3
+      }
+    },
+    "providers": {
+      "Groq": 18,
+      "Amazon Bedrock": 5,
+      "DeepInfra": 5,
+      "PrimeIntellect": 8
+    },
+    "costs": {
+      "api_reported": 36
+    },
+    "cost_set_usd": "0.00710864",
+    "cost_per_solved_usd": "0.0002961933333333333333333333333",
+    "cached_tokens": 2336,
+    "cached_token_data_present": 36,
+    "reasoning_tokens": 16494,
+    "reasoning_token_data_present": 36
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-24",
+  "usd_to_rub": 82.7624,
+  "pilot_households": 500,
+  "sessions_per_household": 4,
+  "ingredient_tasks_per_session": 8,
+  "api_fixed_rub_per_month": 0,
+  "server": {
+    "model": "openai/gpt-oss-20b",
+    "purchase_rub": 218332,
+    "lifetime_months": 36,
+    "placement_rub_per_month": 2000,
+    "maintenance_hours_per_month": 2,
+    "maintenance_rub_per_hour": 1000,
+    "electricity_rub_per_kwh": 12.08,
+    "idle_kw": 0.06,
+    "active_kw": 0.25,
+    "days_per_month": 30,
+    "hours_per_day": 24,
+    "peak_factor": 2,
+    "max_peak_utilization": 0.7,
+    "prefill_tokens_per_s": 2000,
+    "decode_tokens_per_s": 90,
+    "other_seconds_per_attempt": 0.25,
+    "external_rub_per_attempt": 0,
+    "price_checked_at": "2026-12-24"
+  }
+}

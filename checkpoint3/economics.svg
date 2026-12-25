@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="title desc">
+<title id="title">Сравнение месячных расходов API и собственного сервера</title>
+<desc id="desc">Число решённых задач в месяц по оси X, расходы в рублях по оси Y. Серверная линия ограничена мощностью.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#19273c">
+<text x="50.00" y="45.00" font-size="26" text-anchor="start" fill="#19273c" font-weight="bold">Экономика подбора одного ингредиента</text>
+<text x="50.00" y="73.00" font-size="14" text-anchor="start" fill="#52647a" font-weight="normal">Расходы по журналу API и расчёт локальной GPT-OSS-20B · рубли в месяц</text>
+<line x1="50.00" y1="110.00" x2="78.00" y2="110.00" stroke="#187b76" stroke-width="4"/>
+<text x="87.00" y="115.00" font-size="13" text-anchor="start" fill="#19273c" font-weight="normal">Amazon Nova Micro</text>
+<line x1="315.00" y1="110.00" x2="343.00" y2="110.00" stroke="#93632a" stroke-width="4"/>
+<text x="352.00" y="115.00" font-size="13" text-anchor="start" fill="#19273c" font-weight="normal">Claude Haiku 5.5 (оценка)</text>
+<line x1="580.00" y1="110.00" x2="608.00" y2="110.00" stroke="#425bc1" stroke-width="4"/>
+<text x="617.00" y="115.00" font-size="13" text-anchor="start" fill="#19273c" font-weight="normal">GPT-OSS-20B</text>
+<line x1="845.00" y1="110.00" x2="873.00" y2="110.00" stroke="#a42c4a" stroke-width="4"/>
+<text x="883.00" y="115.00" font-size="13" text-anchor="start" fill="#19273c" font-weight="normal">Свой сервер</text>
+<text x="120.00" y="135.00" font-size="13" text-anchor="start" fill="#52647a" font-weight="normal">Расходы, ₽/мес.</text>
+<line x1="120.00" y1="475.00" x2="1050.00" y2="475.00" stroke="#e2e8ef" stroke-width="1"/>
+<text x="106.00" y="480.00" font-size="12" text-anchor="end" fill="#52647a" font-weight="normal">0</text>
+<line x1="120.00" y1="420.00" x2="1050.00" y2="420.00" stroke="#e2e8ef" stroke-width="1"/>
+<text x="106.00" y="425.00" font-size="12" text-anchor="end" fill="#52647a" font-weight="normal">2 333</text>
+<line x1="120.00" y1="365.00" x2="1050.00" y2="365.00" stroke="#e2e8ef" stroke-width="1"/>
+<text x="106.00" y="370.00" font-size="12" text-anchor="end" fill="#52647a" font-weight="normal">4 667</text>
+<line x1="120.00" y1="310.00" x2="1050.00" y2="310.00" stroke="#e2e8ef" stroke-width="1"/>
+<text x="106.00" y="315.00" font-size="12" text-anchor="end" fill="#52647a" font-weight="normal">7 000</text>
+<line x1="120.00" y1="255.00" x2="1050.00" y2="255.00" stroke="#e2e8ef" stroke-width="1"/>
+<text x="106.00" y="260.00" font-size="12" text-anchor="end" fill="#52647a" font-weight="normal">9 333</text>
+<line x1="120.00" y1="200.00" x2="1050.00" y2="200.00" stroke="#e2e8ef" stroke-width="1"/>
+<text x="106.00" y="205.00" font-size="12" text-anchor="end" fill="#52647a" font-weight="normal">11 667</text>
+<line x1="120.00" y1="145.00" x2="1050.00" y2="145.00" stroke="#e2e8ef" stroke-width="1"/>
+<text x="106.00" y="150.00" font-size="12" text-anchor="end" fill="#52647a" font-weight="normal">14 000</text>
+<line x1="120.00" y1="475.00" x2="120.00" y2="481.00" stroke="#8290a2" stroke-width="1"/>
+<text x="120.00" y="500.00" font-size="12" text-anchor="middle" fill="#52647a" font-weight="normal">0</text>
+<line x1="275.00" y1="475.00" x2="275.00" y2="481.00" stroke="#8290a2" stroke-width="1"/>
+<text x="275.00" y="500.00" font-size="12" text-anchor="middle" fill="#52647a" font-weight="normal">20</text>
+<line x1="430.00" y1="475.00" x2="430.00" y2="481.00" stroke="#8290a2" stroke-width="1"/>
+<text x="430.00" y="500.00" font-size="12" text-anchor="middle" fill="#52647a" font-weight="normal">40</text>
+<line x1="585.00" y1="475.00" x2="585.00" y2="481.00" stroke="#8290a2" stroke-width="1"/>
+<text x="585.00" y="500.00" font-size="12" text-anchor="middle" fill="#52647a" font-weight="normal">60</text>
+<line x1="740.00" y1="475.00" x2="740.00" y2="481.00" stroke="#8290a2" stroke-width="1"/>
+<text x="740.00" y="500.00" font-size="12" text-anchor="middle" fill="#52647a" font-weight="normal">80</text>
+<line x1="895.00" y1="475.00" x2="895.00" y2="481.00" stroke="#8290a2" stroke-width="1"/>
+<text x="895.00" y="500.00" font-size="12" text-anchor="middle" fill="#52647a" font-weight="normal">100</text>
+<line x1="1050.00" y1="475.00" x2="1050.00" y2="481.00" stroke="#8290a2" stroke-width="1"/>
+<text x="1050.00" y="500.00" font-size="12" text-anchor="middle" fill="#52647a" font-weight="normal">120</text>
+<line x1="120.00" y1="475.00" x2="1050.00" y2="475.00" stroke="#8290a2" stroke-width="1.3"/>
+<line x1="120.00" y1="475.00" x2="120.00" y2="145.00" stroke="#8290a2" stroke-width="1.3"/>
+<line x1="244.00" y1="145.00" x2="244.00" y2="475.00" stroke="#75879d" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="925.40" y1="145.00" x2="925.40" y2="475.00" stroke="#a42c4a" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="120.00" y1="475.00" x2="1050.00" y2="469.19" stroke="#187b76" stroke-width="3"/>
+<circle cx="244.00" cy="474.23" r="5" fill="#187b76" stroke="white" stroke-width="1.5"/>
+<line x1="120.00" y1="475.00" x2="1050.00" y2="440.87" stroke="#93632a" stroke-width="3"/>
+<circle cx="244.00" cy="470.45" r="5" fill="#93632a" stroke="white" stroke-width="1.5"/>
+<line x1="120.00" y1="475.00" x2="1050.00" y2="405.66" stroke="#425bc1" stroke-width="3"/>
+<circle cx="244.00" cy="465.75" r="5" fill="#425bc1" stroke="white" stroke-width="1.5"/>
+<line x1="120.00" y1="225.46" x2="925.40" y2="211.82" stroke="#a42c4a" stroke-width="4"/>
+<circle cx="925.40" cy="211.82" r="5" fill="#a42c4a" stroke="white" stroke-width="1.5"/>
+<circle cx="244.00" cy="223.36" r="5" fill="#a42c4a" stroke="white" stroke-width="1.5"/>
+<text x="915.40" y="197.82" font-size="14" text-anchor="end" fill="#a42c4a" font-weight="bold">11 165 ₽</text>
+<text x="585.00" y="528.00" font-size="15" text-anchor="middle" fill="#19273c" font-weight="normal">Решённые задачи в месяц, тыс.</text>
+<text x="50.00" y="570.00" font-size="16" text-anchor="start" fill="#19273c" font-weight="bold">Пилот: 16 000 задач/мес.  ·  Предел сервера: 103 923 задач/мес.</text>
+<text x="50.00" y="600.00" font-size="14" text-anchor="start" fill="#19273c" font-weight="normal">Экстраполяция точки равенства с GPT-OSS по API: 558 716 задач/мес.</text>
+<text x="50.00" y="625.00" font-size="13" text-anchor="start" fill="#52647a" font-weight="normal">Линия сервера обрывается на пределе мощности; пересечений в допустимой области нет.</text>
+<text x="50.00" y="650.00" font-size="12" text-anchor="start" fill="#52647a" font-weight="normal">Оценка на 2026-12-24 · открытая модель локально не запускалась · параметры и источники: economics.md</text>
+</g></svg>
