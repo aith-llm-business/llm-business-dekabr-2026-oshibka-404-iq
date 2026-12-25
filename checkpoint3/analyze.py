@@ -159,7 +159,7 @@ def main():
             cost_usd_reported=u.get("cost"), cost_usd=c, cost_source=origin))
 
     with (args.out/"run_costs.csv").open("w", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=list(records[0]))
+        writer = csv.DictWriter(f, fieldnames=list(records[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(records)
 
